@@ -1,0 +1,47 @@
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #8bbcc7; /* azul claro */
+}
+
+
+.header {
+    background: linear-gradient(to right, #3a0ca3, #7209b7);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.badge {
+    background-color: #ffd60a;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-right: 12px;
+}
+
+
+.titulo-header {
+    color: #cdb4db;
+    font-size: 15px;
+}
+
+.contenido {
+    padding: 50px 80px;
+}
+
+
+h1 {
+    color: red;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+
+p {
+    font-size: 20px;
+    color: #111;
+}
